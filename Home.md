@@ -71,7 +71,9 @@ We added AirPods and wallets to the label map according to the characteristics o
 - [Airpod dataset] : https://universe.roboflow.com/yolov5-oi1fm/detect-airpod/dataset/2
 
 Output of detection
+
 ![DetectionOutput](https://github.com/GraduationProjectTeam7/GraduationProject/assets/111437074/a08480fc-3364-4edb-9a38-e1c988120389)
+
 
 
 
