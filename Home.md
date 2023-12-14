@@ -66,6 +66,13 @@ This api is pretrained model that used COCO Dataset.
 
 We added AirPods and wallets to the label map according to the characteristics of our application.
 
+- [Wallet dataset] : https://universe.roboflow.com/project-a5ktq/wallets/dataset/2
+
+- [Airpod dataset] : https://universe.roboflow.com/yolov5-oi1fm/detect-airpod/dataset/2
+
+Output of detection
+![detectionoutput](./assets/image/DetectionOutput.jpg)
+
 
 ## 기술 스택
 - 프론트엔드: Flutter
